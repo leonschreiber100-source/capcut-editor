@@ -1,0 +1,9 @@
+fx/fx_learned.json
+__pycache__/
+*.bak*
+*.mp4
+*.mp3
+*.wav
+*.json.faces.json
+.DS_Store
+fx/
