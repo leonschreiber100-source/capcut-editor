@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "limora": {
+      "type": "http",
+      "url": "https://limora.ai/mcp"
+    }
+  }
+}
